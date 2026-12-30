@@ -1,0 +1,17 @@
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.*
+*_override.tf
+*_override.tf.*
+.terraformrc
+terraform.rc
+*.retry
+*.pem
+.DS_Store
+.env
